@@ -6,7 +6,7 @@ The study quantizes Llama 3.2 1B and 3B Instruct to GGUF (Q8_0, Q4_K_M, Q3_K_M) 
 
 ## Contents
 - `cuantizacion_llama32_gguf.ipynb`: notebook that builds the GGUF files, runs the evaluation (Kaggle, 2×T4) and computes the statistics (paired Newcombe interval, exact McNemar with Holm correction, bootstrap).
-- `resultados/`: per-model answers (`det_*.csv`), accuracy tables and figures.
+- `results/`: per-model answers (`det_*.csv`), accuracy tables and figures.
 
 ## How to reproduce
 1. Open the notebook on Kaggle with a GPU T4 and Internet on.
